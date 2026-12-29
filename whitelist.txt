@@ -1,0 +1,29 @@
+# ============================================================
+# WHITELIST LOCALE - Stato Sistema
+# ------------------------------------------------------------
+# Inserisci qui i programmi o le cartelle specifici di questo
+# computer che consideri affidabili, anche se non hanno una
+# firma digitale classica o si trovano in AppData / Downloads.
+#
+# Una regola per riga (le righe con # vengono ignorate).
+# Formati supportati:
+#   1) Nome file eseguibile   -> es. MioProgramma.exe
+#   2) Percorso completo      -> es. D:\Tools\MioTool\app.exe
+#   3) Cartella (con \ finale)-> es. C:\Users\Utente\AppData\Local\Programs\MioTool\
+#   4) Publisher certificato  -> es. publisher:Nome Azienda
+#
+# Puoi modificare questo file a mano oppure usare il pulsante
+# "Whitelist" nell'interfaccia grafica.
+# ============================================================
+C:\Users\Utente\AppData\Local\Programs\@codebufffreebuff-desktop\Freebuff.exe
+C:\Users\Utente\AppData\Local\Programs\@codebufffreebuff-desktop\resources\bun\bun.exe
+C:\Users\Utente\AppData\Local\npm-cache\_npx\fa0ce8a694828b63\node_modules\@negokaz\excel-mcp-server\dist\excel-mcp-server_windows_amd64_v1\excel-mcp-server.exe
+C:\Users\Utente\AppData\Local\uv\cache\archive-v0\WgYjXVoOt8hAbC0s\Scripts\markitdown-mcp.exe
+C:\Users\Utente\AppData\Local\uv\cache\archive-v0\WgYjXVoOt8hAbC0s\Scripts\python.exe
+C:\Users\Utente\AppData\Roaming\uv\python\cpython-3.13-windows-x86_64-none\python.exe
+C:\Users\Utente\AppData\Local\Microsoft\WinGet\Links\uv.exe
+C:\Users\Utente\AppData\Local\Microsoft\WinGet\Links\uvx.exe
+C:\Program Files\WindowsApps\Microsoft.StartExperiencesApp_1.460.2.0_x64__8wekyb3d8bbwe\MicrosoftStartFeedProvider\MicrosoftStartFeedProvider.exe
+D:\Users\Utente\AppData\Local\Programs\Veezie.st\Veezie.st.exe
+C:\Users\Public\Daybreak Game Company\Installed Games\DC Universe Online\Unreal3\Binaries\Win64\DCGAME.EXE
+C:\Users\Public\Daybreak Game Company\Installed Games\DC Universe Online\Unreal3\Binaries\Win64\crashpad_handler.exe
